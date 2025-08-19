@@ -271,7 +271,7 @@ class BaseStockDataLoader(DataLoader):
         data = data.dropna(how='all')
         
         # Forward fill missing values (common in stock data)
-        data = data.fillna(method='ffill')
+        data = data.ffill()
         
         # Remove any remaining NaN values
         data = data.dropna()
