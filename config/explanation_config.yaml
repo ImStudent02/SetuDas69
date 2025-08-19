@@ -1,0 +1,36 @@
+# Explanation Configuration
+
+# SHAP Configuration
+shap_config:
+  explainer_type: tree  # tree, linear, kernel
+  max_evals: 1000
+  feature_perturbation: tree_path_dependent
+  check_additivity: false
+
+# LIME Configuration
+lime_config:
+  mode: regression
+  num_features: 10
+  num_samples: 5000
+  distance_metric: euclidean
+  kernel_width: null
+
+# Global Explanation Settings
+global_explanation:
+  top_features: 20
+  sample_size: 1000
+  aggregation_method: mean
+
+# Visualization Settings
+visualization:
+  plot_type: summary  # summary, waterfall, force
+  max_display: 15
+  show_values: true
+  color_scheme: RdYlBu_r
+
+# Performance Settings
+performance:
+  parallel_processing: true
+  n_jobs: -1
+  batch_size: 100
+  cache_explanations: true

@@ -1,0 +1,33 @@
+# Data Configuration
+
+# Data Source Configuration
+data_source: yfinance  # yfinance, alpha_vantage, csv, kaggle
+data_params:
+  api_key: null
+  rate_limit: 5  # requests per minute
+  timeout: 30
+  retry_attempts: 3
+
+# Data Selection
+symbols:
+  - AAPL
+  - GOOGL
+  - MSFT
+  - TSLA
+
+date_range:
+  start_date: '2020-01-01'
+  end_date: '2024-01-01'
+
+# Data Quality
+data_quality:
+  min_data_points: 100
+  max_missing_ratio: 0.1
+  validate_ohlc: true
+  check_volume: true
+
+# Caching
+caching:
+  enable_cache: true
+  cache_dir: data/cache
+  cache_expiry_hours: 24

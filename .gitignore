@@ -1,3 +1,4 @@
-Daraset/
+Dataset/
 *.pth
 *.pkl
+src\data\__pycache__

@@ -1,0 +1,48 @@
+# Model Configuration
+model_type: xgboost
+model_params:
+  n_estimators: 100
+  max_depth: 6
+  learning_rate: 0.1
+  subsample: 0.8
+  colsample_bytree: 0.8
+  random_state: 42
+
+# Training Configuration
+train_test_split: 0.2
+validation_split: 0.2
+cross_validation_folds: 5
+early_stopping_rounds: 10
+
+# Feature Engineering
+feature_engineering:
+  technical_indicators: true
+  lag_features: true
+  rolling_features: true
+  lag_periods: [1, 2, 3, 5, 10]
+  rolling_windows: [5, 10, 20, 50]
+  technical_indicators_config:
+    sma_periods: [5, 10, 20, 50]
+    ema_periods: [12, 26]
+    rsi_period: 14
+    macd_config:
+      fast: 12
+      slow: 26
+      signal: 9
+    bollinger_period: 20
+    bollinger_std: 2
+
+# Data Preprocessing
+preprocessing:
+  normalize_features: true
+  handle_missing_values: forward_fill
+  outlier_detection: true
+  outlier_method: iqr
+  outlier_threshold: 1.5
+
+# Model Evaluation
+evaluation_metrics:
+  - rmse
+  - mae
+  - mape
+  - r2_score
