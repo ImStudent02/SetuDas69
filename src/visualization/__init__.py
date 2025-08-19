@@ -1,0 +1,1 @@
+"""Visualization components for plots, charts, and dashboards."""

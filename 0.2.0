@@ -1,0 +1,44 @@
+Collecting lime
+  Downloading lime-0.2.0.1.tar.gz (275 kB)
+  Preparing metadata (setup.py): started
+  Preparing metadata (setup.py): finished with status 'done'
+Requirement already satisfied: matplotlib in c:\users\yashk\.conda\envs\pytorch_env\lib\site-packages (from lime) (3.9.4)
+Requirement already satisfied: numpy in c:\users\yashk\.conda\envs\pytorch_env\lib\site-packages (from lime) (2.0.1)
+Requirement already satisfied: scipy in c:\users\yashk\.conda\envs\pytorch_env\lib\site-packages (from lime) (1.13.1)
+Requirement already satisfied: tqdm in c:\users\yashk\.conda\envs\pytorch_env\lib\site-packages (from lime) (4.67.1)
+Requirement already satisfied: scikit-learn>=0.18 in c:\users\yashk\.conda\envs\pytorch_env\lib\site-packages (from lime) (1.6.1)
+Collecting scikit-image>=0.12 (from lime)
+  Downloading scikit_image-0.24.0-cp39-cp39-win_amd64.whl.metadata (14 kB)
+Requirement already satisfied: networkx>=2.8 in c:\users\yashk\.conda\envs\pytorch_env\lib\site-packages (from scikit-image>=0.12->lime) (3.2.1)
+Requirement already satisfied: pillow>=9.1 in c:\users\yashk\.conda\envs\pytorch_env\lib\site-packages (from scikit-image>=0.12->lime) (11.0.0)
+Requirement already satisfied: imageio>=2.33 in c:\users\yashk\.conda\envs\pytorch_env\lib\site-packages (from scikit-image>=0.12->lime) (2.37.0)
+Collecting tifffile>=2022.8.12 (from scikit-image>=0.12->lime)
+  Downloading tifffile-2024.8.30-py3-none-any.whl.metadata (31 kB)
+Requirement already satisfied: packaging>=21 in c:\users\yashk\.conda\envs\pytorch_env\lib\site-packages (from scikit-image>=0.12->lime) (24.2)
+Collecting lazy-loader>=0.4 (from scikit-image>=0.12->lime)
+  Downloading lazy_loader-0.4-py3-none-any.whl.metadata (7.6 kB)
+Requirement already satisfied: joblib>=1.2.0 in c:\users\yashk\.conda\envs\pytorch_env\lib\site-packages (from scikit-learn>=0.18->lime) (1.5.1)
+Requirement already satisfied: threadpoolctl>=3.1.0 in c:\users\yashk\.conda\envs\pytorch_env\lib\site-packages (from scikit-learn>=0.18->lime) (3.5.0)
+Requirement already satisfied: contourpy>=1.0.1 in c:\users\yashk\.conda\envs\pytorch_env\lib\site-packages (from matplotlib->lime) (1.3.0)
+Requirement already satisfied: cycler>=0.10 in c:\users\yashk\.conda\envs\pytorch_env\lib\site-packages (from matplotlib->lime) (0.12.1)
+Requirement already satisfied: fonttools>=4.22.0 in c:\users\yashk\.conda\envs\pytorch_env\lib\site-packages (from matplotlib->lime) (4.55.4)
+Requirement already satisfied: kiwisolver>=1.3.1 in c:\users\yashk\.conda\envs\pytorch_env\lib\site-packages (from matplotlib->lime) (1.4.7)
+Requirement already satisfied: pyparsing>=2.3.1 in c:\users\yashk\.conda\envs\pytorch_env\lib\site-packages (from matplotlib->lime) (3.2.1)
+Requirement already satisfied: python-dateutil>=2.7 in c:\users\yashk\.conda\envs\pytorch_env\lib\site-packages (from matplotlib->lime) (2.9.0.post0)
+Requirement already satisfied: importlib-resources>=3.2.0 in c:\users\yashk\.conda\envs\pytorch_env\lib\site-packages (from matplotlib->lime) (6.5.2)
+Requirement already satisfied: colorama in c:\users\yashk\.conda\envs\pytorch_env\lib\site-packages (from tqdm->lime) (0.4.6)
+Requirement already satisfied: zipp>=3.1.0 in c:\users\yashk\.conda\envs\pytorch_env\lib\site-packages (from importlib-resources>=3.2.0->matplotlib->lime) (3.21.0)
+Requirement already satisfied: six>=1.5 in c:\users\yashk\.conda\envs\pytorch_env\lib\site-packages (from python-dateutil>=2.7->matplotlib->lime) (1.17.0)
+Downloading scikit_image-0.24.0-cp39-cp39-win_amd64.whl (12.9 MB)
+   ---------------------------------------- 12.9/12.9 MB 2.7 MB/s eta 0:00:00
+Downloading lazy_loader-0.4-py3-none-any.whl (12 kB)
+Downloading tifffile-2024.8.30-py3-none-any.whl (227 kB)
+Building wheels for collected packages: lime
+  Building wheel for lime (setup.py): started
+  Building wheel for lime (setup.py): finished with status 'done'
+  Created wheel for lime: filename=lime-0.2.0.1-py3-none-any.whl size=283840 sha256=0bfee12e83ddddfc1a9df714289e52e693453929876f67252314d2bea3d788aa
+  Stored in directory: c:\users\yashk\appdata\local\pip\cache\wheels\ed\d7\c9\5a0130d06d6310bc6cbe55220e6e72dcb8c4eff9a478717066
+Successfully built lime
+Installing collected packages: tifffile, lazy-loader, scikit-image, lime
+Successfully installed lazy-loader-0.4 lime-0.2.0.1 scikit-image-0.24.0 tifffile-2024.8.30
+

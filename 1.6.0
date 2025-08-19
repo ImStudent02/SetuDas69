@@ -1,0 +1,9 @@
+Collecting xgboost
+  Downloading xgboost-2.1.4-py3-none-win_amd64.whl.metadata (2.1 kB)
+Requirement already satisfied: numpy in c:\users\yashk\.conda\envs\pytorch_env\lib\site-packages (from xgboost) (2.0.1)
+Requirement already satisfied: scipy in c:\users\yashk\.conda\envs\pytorch_env\lib\site-packages (from xgboost) (1.13.1)
+Downloading xgboost-2.1.4-py3-none-win_amd64.whl (124.9 MB)
+   ---------------------------------------- 124.9/124.9 MB 3.5 MB/s eta 0:00:00
+Installing collected packages: xgboost
+Successfully installed xgboost-2.1.4
+
