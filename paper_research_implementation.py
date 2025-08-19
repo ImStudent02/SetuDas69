@@ -149,15 +149,46 @@ class PaperResearchSystem:
         
         # Train model
         trainer = XGBoostTrainer()
-        trainer.train(X_train, y_train)
+        trainer.train_with_validation(X_train, y_train)
         
         # Make predictions
-        train_predictions = trainer.predict(X_train)
-        test_predictions = trainer.predict(X_test)
+        train_predictions = trainer.predict_with_validation(X_train)
+        test_predictions = trainer.predict_with_validation(X_test)
         
         # Evaluate model
-        train_metrics = trainer.evaluate(y_train, train_predictions)
-        test_metrics = trainer.evaluate(y_test, test_predictions)
+        from sklearn.metrics import mean_squared_error, mean_absolute_error, r2_score
+        
+        # Calculate training metrics
+        train_rmse = np.sqrt(mean_squared_error(y_train, train_predictions))
+        train_mae = mean_absolute_error(y_train, train_predictions)
+        train_r2 = r2_score(y_train, train_predictions)
+        train_mape = np.mean(np.abs((y_train - train_predictions) / y_train)) * 100
+        
+        train_metrics = {
+            'rmse': train_rmse,
+            'mae': train_mae,
+            'r2_score': train_r2,
+            'mape': train_mape
+        }
+        
+        # Calculate test metrics
+        test_rmse = np.sqrt(mean_squared_error(y_test, test_predictions))
+        test_mae = mean_absolute_error(y_test, test_predictions)
+        test_r2 = r2_score(y_test, test_predictions)
+        test_mape = np.mean(np.abs((y_test - test_predictions) / y_test)) * 100
+        
+        # Directional accuracy for test set
+        y_test_diff = np.diff(y_test.values)
+        test_pred_diff = np.diff(test_predictions)
+        directional_accuracy = np.mean(np.sign(y_test_diff) == np.sign(test_pred_diff)) * 100
+        
+        test_metrics = {
+            'rmse': test_rmse,
+            'mae': test_mae,
+            'r2_score': test_r2,
+            'mape': test_mape,
+            'directional_accuracy': directional_accuracy
+        }
         
         # Get feature importance
         feature_importance = trainer.get_feature_importance()
@@ -567,7 +598,6 @@ def main():
         'tsla',  # Tesla
         'amzn',  # Amazon
         'nvda',  # NVIDIA
-        'meta',  # Meta (if available)
         'nflx',  # Netflix
         'dis',   # Disney
         'ko'     # Coca-Cola
