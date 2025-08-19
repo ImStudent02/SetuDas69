@@ -437,3 +437,31 @@ Kaggle. https://www.kaggle.com/datasets/borismarjanovic/price-volume-data-for-al
 *Last Updated: August 19, 2025 | Version: 1.0.0 | Status: Production Ready*
 
 *Developed by YC Mayani & Setu Das | Dataset: Kaggle Price Volume Data for All US Stocks & ETFs*
+#
+# ⚠️ **Important Limitations & Disclaimers**
+
+### **🚨 Critical Performance Warning**
+**This model is NOT suitable for actual trading or financial decisions.** The current implementation has significant limitations:
+
+- **Limited Accuracy**: Average R² = 0.7409 (moderate performance)
+- **Inconsistent Results**: Performance varies dramatically by stock
+- **Negative R² Cases**: Some stocks show worse-than-baseline performance
+- **Academic Purpose Only**: Designed for research and learning, not production trading
+
+### **📋 Detailed Limitations**
+For a comprehensive analysis of limitations and future improvement roadmap, see:
+**[LIMITATIONS_AND_FUTURE_IMPROVEMENTS.md](./LIMITATIONS_AND_FUTURE_IMPROVEMENTS.md)**
+
+This document covers:
+- ⚠️ **Honest performance assessment**
+- 🔍 **Detailed limitation analysis**
+- 🚀 **Comprehensive improvement roadmap**
+- 💡 **Specific technical enhancements**
+- 📋 **12-month implementation plan**
+
+### **⚖️ Legal Disclaimer**
+- **No Financial Advice**: This system is for educational and research purposes only
+- **No Trading Recommendations**: Do not use for actual investment decisions
+- **Risk Warning**: Trading involves substantial risk of loss
+- **Past Performance**: Does not guarantee future results
+- **Professional Advice**: Consult qualified financial advisors before investing
