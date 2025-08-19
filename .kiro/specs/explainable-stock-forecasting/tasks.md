@@ -142,9 +142,11 @@
   - _Requirements: 4.3_
 
 
+
 - [ ] 7. Implement main application workflow
 - [ ] 7.1 Create configuration management system
   - Code configuration classes for ModelConfig and ExplanationConfig
+
   - Implement YAML/JSON configuration file loading and validation
   - Write unit tests for configuration management
   - _Requirements: 6.3_
