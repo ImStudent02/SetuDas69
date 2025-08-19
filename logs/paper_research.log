@@ -1,0 +1,41 @@
+2025-08-19 16:05:37,157 - xai_stock_forecasting - INFO - Paper Research System initialized
+2025-08-19 16:05:37,157 - xai_stock_forecasting - INFO - Starting paper experiment with 10 stocks
+2025-08-19 16:05:37,157 - xai_stock_forecasting - INFO - Starting analysis for aapl
+2025-08-19 16:05:37,207 - xai_stock_forecasting - INFO - Loaded 8364 records for aapl
+2025-08-19 16:05:37,211 - xai_stock_forecasting - INFO - Engineering features for aapl
+2025-08-19 16:05:37,211 - xai_stock_forecasting - ERROR - Failed to analyze aapl: 'FeatureEngineer' object has no attribute 'create_features'
+2025-08-19 16:05:37,215 - xai_stock_forecasting - INFO - Starting analysis for googl
+2025-08-19 16:05:37,226 - xai_stock_forecasting - INFO - Loaded 3333 records for googl
+2025-08-19 16:05:37,227 - xai_stock_forecasting - INFO - Engineering features for googl
+2025-08-19 16:05:37,229 - xai_stock_forecasting - ERROR - Failed to analyze googl: 'FeatureEngineer' object has no attribute 'create_features'
+2025-08-19 16:05:37,230 - xai_stock_forecasting - INFO - Starting analysis for msft
+2025-08-19 16:05:37,252 - xai_stock_forecasting - INFO - Loaded 7983 records for msft
+2025-08-19 16:05:37,252 - xai_stock_forecasting - INFO - Engineering features for msft
+2025-08-19 16:05:37,252 - xai_stock_forecasting - ERROR - Failed to analyze msft: 'FeatureEngineer' object has no attribute 'create_features'
+2025-08-19 16:05:37,254 - xai_stock_forecasting - INFO - Starting analysis for tsla
+2025-08-19 16:05:37,263 - xai_stock_forecasting - INFO - Loaded 1858 records for tsla
+2025-08-19 16:05:37,264 - xai_stock_forecasting - INFO - Engineering features for tsla
+2025-08-19 16:05:37,265 - xai_stock_forecasting - ERROR - Failed to analyze tsla: 'FeatureEngineer' object has no attribute 'create_features'
+2025-08-19 16:05:37,266 - xai_stock_forecasting - INFO - Starting analysis for amzn
+2025-08-19 16:05:37,282 - xai_stock_forecasting - INFO - Loaded 5153 records for amzn
+2025-08-19 16:05:37,282 - xai_stock_forecasting - INFO - Engineering features for amzn
+2025-08-19 16:05:37,282 - xai_stock_forecasting - ERROR - Failed to analyze amzn: 'FeatureEngineer' object has no attribute 'create_features'
+2025-08-19 16:05:37,282 - xai_stock_forecasting - INFO - Starting analysis for nvda
+2025-08-19 16:05:37,294 - xai_stock_forecasting - INFO - Loaded 4733 records for nvda
+2025-08-19 16:05:37,294 - xai_stock_forecasting - INFO - Engineering features for nvda
+2025-08-19 16:05:37,294 - xai_stock_forecasting - ERROR - Failed to analyze nvda: 'FeatureEngineer' object has no attribute 'create_features'
+2025-08-19 16:05:37,302 - xai_stock_forecasting - INFO - Starting analysis for meta
+2025-08-19 16:05:37,303 - xai_stock_forecasting - ERROR - Failed to load data for meta: Stock data file not found: Dataset/Stocks/meta.us.txt
+2025-08-19 16:05:37,304 - xai_stock_forecasting - ERROR - Failed to analyze meta: Stock data file not found: Dataset/Stocks/meta.us.txt
+2025-08-19 16:05:37,304 - xai_stock_forecasting - INFO - Starting analysis for nflx
+2025-08-19 16:05:37,317 - xai_stock_forecasting - INFO - Loaded 3201 records for nflx
+2025-08-19 16:05:37,318 - xai_stock_forecasting - INFO - Engineering features for nflx
+2025-08-19 16:05:37,318 - xai_stock_forecasting - ERROR - Failed to analyze nflx: 'FeatureEngineer' object has no attribute 'create_features'
+2025-08-19 16:05:37,319 - xai_stock_forecasting - INFO - Starting analysis for dis
+2025-08-19 16:05:37,345 - xai_stock_forecasting - INFO - Loaded 12072 records for dis
+2025-08-19 16:05:37,345 - xai_stock_forecasting - INFO - Engineering features for dis
+2025-08-19 16:05:37,350 - xai_stock_forecasting - ERROR - Failed to analyze dis: 'FeatureEngineer' object has no attribute 'create_features'
+2025-08-19 16:05:37,351 - xai_stock_forecasting - INFO - Starting analysis for ko
+2025-08-19 16:05:37,379 - xai_stock_forecasting - INFO - Loaded 12075 records for ko
+2025-08-19 16:05:37,379 - xai_stock_forecasting - INFO - Engineering features for ko
+2025-08-19 16:05:37,379 - xai_stock_forecasting - ERROR - Failed to analyze ko: 'FeatureEngineer' object has no attribute 'create_features'

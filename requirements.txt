@@ -1,14 +1,40 @@
-pandas>=1.5.0
+# Core ML and Data Science
 numpy>=1.21.0
-scikit-learn>=1.1.0
-xgboost>=1.6.0
+pandas>=1.3.0
+scikit-learn>=1.0.0
+scipy>=1.7.0
+
+# Machine Learning Models
+xgboost>=1.5.0
+
+# Explainable AI
 shap>=0.41.0
-lime>=0.2.0
+
+# Visualization
 matplotlib>=3.5.0
 seaborn>=0.11.0
 plotly>=5.0.0
+
+# Data Processing
+ta>=0.10.0  # Technical Analysis library
+yfinance>=0.1.70  # Yahoo Finance data
+
+# Configuration and Utilities
 pyyaml>=6.0
-requests>=2.28.0
-python-dotenv>=0.19.0
-pytest>=7.0.0
-pytest-cov>=4.0.0
+python-dateutil>=2.8.0
+pathlib2>=2.3.0
+
+# Logging and Progress
+tqdm>=4.62.0
+
+# Testing (optional)
+pytest>=6.0.0
+pytest-cov>=3.0.0
+
+# Jupyter (for research notebooks)
+jupyter>=1.0.0
+ipykernel>=6.0.0
+
+# Additional utilities
+argparse>=1.4.0  # Usually built-in
+typing-extensions>=4.0.0

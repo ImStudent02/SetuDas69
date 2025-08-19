@@ -1,0 +1,13 @@
+{
+  "experiment_info": {
+    "start_time": "2025-08-19T16:05:37.157905",
+    "dataset_path": "Dataset/Stocks/",
+    "methodology": "XGBoost with SHAP explanations",
+    "end_time": "2025-08-19T16:05:37.379470",
+    "total_time": 0.22156500816345215,
+    "successful_analyses": 0
+  },
+  "stocks_analyzed": {},
+  "comparative_metrics": {},
+  "paper_figures": []
+}
